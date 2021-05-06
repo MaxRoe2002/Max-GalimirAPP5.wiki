@@ -15,6 +15,15 @@ or
 # General Requirements (16 Marks) 
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
+Our game contains these features:
+1. The player can move around a spaceship and shoot bullets.
+2. Metoroids will be flying at the user and attempting to hit them to try and destroy the ship.
+3. As the player destroys the metoroids the user will obtain 10 points.
+4. If the player gets hit by the metoroids then they will lose 20 health out of 100.
+5. The background of the game will be in space.
+6. The game will have a space themed song playing in the background whilst the user is playing.
+7. There will be two levels, once the user has defeated 10 meteroids they will be moved to level 2 with a boss level.
+
 The game must contain the following general features
 1. The player can move a character around the screen to accomplish some objective.
 2. Other moving objects/characters will try to stop the player accomplishing their objective.
