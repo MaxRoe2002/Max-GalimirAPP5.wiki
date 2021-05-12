@@ -50,6 +50,11 @@ The majority of the marks > 70% are for a simple working game.
 ![Game Use Case Diagram](https://github.com/MaxRoe2002/Max-GalimirAPP5/blob/master/usecasediagram5.png)
 # Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+Name: 2DMonoGame
+Description: A 2D game that allows the user to use a spaceship and is able to shoot down meteroids that are trying to kill you, once ten meteroids have been killed it moves onto the next and final level. 
+Actors: Anybody can play the game.
+Triggers: Running the program through the console app.
+Preconditions: The code runs and does a full build, otherwise it won't run and execute the code.
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
 # Game Class Diagram (10 marks)
