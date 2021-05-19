@@ -16,8 +16,8 @@ or
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
 Our game contains these features:
-1. The player can move around a spaceship and shoot bullets.
-2. Metoroids will be flying at the user and attempting to hit them to try and destroy the ship.
+1. The player can move around a magician and shoots lasers.
+2. Metoroids will be flying at the user and attempting to hit them to try and destroy the magician.
 3. As the player destroys the metoroids the user will obtain 10 points.
 4. If the player gets hit by the metoroids then they will lose 20 health out of 100.
 5. The background of the game will be in space.
