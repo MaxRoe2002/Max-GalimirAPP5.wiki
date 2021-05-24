@@ -67,8 +67,8 @@ The majority of the marks > 70% are for a simple working game.
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Created a start menu when the user runs the game.
+2. Add multiple levels to make the game longer.
+3. Add item pickups to improve the players stats.
+4. Add a score menu to see how many points they have at the end of the game and so that they can beat their high score.
+5. Add a character customization
