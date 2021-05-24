@@ -16,13 +16,10 @@ or
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
 Our game contains these features:
-1. The player can move around a magician and shoots lasers.
+1. The player can move around a magician.
 2. Metoroids will be flying at the user and attempting to hit them to try and destroy the magician.
-3. As the player destroys the metoroids the user will obtain 10 points.
-4. If the player gets hit by the metoroids then they will lose 20 health out of 100.
-5. The background of the game will be in space.
-6. The game will have a space themed song playing in the background whilst the user is playing.
-7. There will be two levels, once the user has defeated 10 meteroids they will be moved to level 2 with a boss level.
+3. The player has to avoid the metoroids to survive.
+4. If the player gets hit by the metoroids then they will die and have to restart.
 
 The game must contain the following general features
 1. The player can move a character around the screen to accomplish some objective.
@@ -50,16 +47,9 @@ The majority of the marks > 70% are for a simple working game.
 ![Game Use Case Diagram](https://github.com/MaxRoe2002/Max-GalimirAPP5/blob/master/usecasediagram5.png)
 # Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
-
-Name: 2DMonoGame
-
-Description: A 2D game that allows the user to use a spaceship and is able to shoot down meteroids that are trying to kill you, once ten meteroids have been killed it moves onto the next and final level. 
-
-Actors: Anybody can play the game.
-
-Triggers: Running the program through the console app.
-
-Preconditions: The code runs and does a full build, otherwise it won't run and execute the code.
+| Actor Action | System Response |
+|:---:|-----|
+| User starts the game | The game starts |
 
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
