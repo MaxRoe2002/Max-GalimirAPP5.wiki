@@ -17,9 +17,9 @@ or
 
 Our game contains these features:
 1. The player can move around a magician.
-2. Metoroids will be flying at the user and attempting to hit them to try and destroy the magician.
-3. The player has to avoid the metoroids to survive.
-4. If the player gets hit by the metoroids then they will die and have to restart.
+2. Meteoroid will be flying at the user and attempting to hit them to try and destroy the magician.
+3. The player has to avoid the meteoroid to survive.
+4. If the player gets hit by the meteoroid then they will die and have to restart.
 
 The game must contain the following general features
 1. The player can move a character around the screen to accomplish some objective.
@@ -49,7 +49,9 @@ The majority of the marks > 70% are for a simple working game.
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 | Actor Action | System Response |
 |:---:|-----|
-| User starts the game | The game starts |
+| User runs the game | The game starts |
+| User uses arrow keys to move | The sprite moves to the user's command |
+| User connects to a meteoroid | The game will restart |
 
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
