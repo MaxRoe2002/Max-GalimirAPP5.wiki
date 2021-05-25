@@ -16,8 +16,8 @@ or
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
 Our game contains these features:
-1. The player can move around a magician.
-2. Meteoroid will be flying at the user and attempting to hit them to try and destroy the magician.
+1. The player can move around a ship.
+2. Meteoroid will be flying at the user and attempting to hit them to try and destroy the ship.
 3. The player has to avoid the meteoroid to survive.
 4. If the player gets hit by the meteoroid then they will die and have to restart.
 5. The player will be allowed to shoot lasers to destroy the meteroids.
