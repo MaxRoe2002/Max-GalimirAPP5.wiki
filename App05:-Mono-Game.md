@@ -67,7 +67,7 @@ The majority of the marks > 70% are for a simple working game.
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ![Start](https://github.com/MaxRoe2002/Max-GalimirAPP5/blob/master/start.png)
 ![Middle](https://github.com/MaxRoe2002/Max-GalimirAPP5/blob/master/middle.png)
-![https://github.com/MaxRoe2002/Max-GalimirAPP5/blob/master/end.png)
+![Restarted due to loss](https://github.com/MaxRoe2002/Max-GalimirAPP5/blob/master/end.png)
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
