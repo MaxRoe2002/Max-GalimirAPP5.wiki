@@ -51,8 +51,9 @@ The majority of the marks > 70% are for a simple working game.
 |:---:|-----|
 | User runs the game | The game starts |
 | User uses arrow keys to move | The sprite moves to the user's command |
-| User connects to a meteoroid | The game will restart |
-| User presses space bar | The sprite will shoot a bullet |
+| User connects to a monster | The game will restart |
+| User avoids enemys twice | You have won the game |
+
 
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
