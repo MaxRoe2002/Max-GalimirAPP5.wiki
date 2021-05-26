@@ -53,6 +53,7 @@ The majority of the marks > 70% are for a simple working game.
 | User uses arrow keys to move | The sprite moves to the user's command |
 | User connects to a monster | The game will restart |
 | User avoids enemys twice | You have won the game |
+| User survives a second | Gains 10 points |
 
 
 # Game Class Diagram (10 marks)
